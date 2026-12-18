@@ -1,0 +1,135 @@
+# Output of src/verify.py on submission/submission.json
+
+## Final stage (cloud workspace, Python 3.13.18, numpy 2.5.3, scipy 1.18.1)
+
+```
+benchmark_id: acoustic-bandgap-cloak-v1 (PASS)
+
+[L1] easy_n16_mono_k16: ALL RULES PASS
+  PASS  shape: (16, 2), expected (16, 2), all finite
+  PASS  inner radius: min |x| = 1.466911334062505, R_in = 1.35, min |x| - R_in = 1.169e-01
+  PASS  outer radius: max |x| = 1.721470265604413, R_out = 2.6, R_out - max |x| = 8.785e-01
+  PASS  pair distance: min pair = 0.320000000142914, d_min = 0.32, min pair - d_min = 1.429e-10
+  PASS  D4 symmetry: largest mirror error = 0.000e+00 (limit 1e-09)
+  info  eta(M=11) = 0.742923319338, eta(M+2) = 0.742925129248, eta(M+4) = 0.742925149026
+  info  relative change M+2 to M+4 = 2.662e-08
+  PASS  multipole convergence: |eta(M+2) - eta(M)| / eta(M+2) = 2.436e-06 (limit 1e-05)
+  PASS  reported eta: reported 0.7429233193, relative difference 0.000e+00 (limit 1e-06)
+  PASS  beats record: eta = 0.742923319338, record = 0.7430240928, margin = 1.007735e-04 (0.014 %)
+  PASS  eta_16 below min(1, baseline): eta_16 = 0.9892681289, baseline = 1.1039541039, margin = 1.073187e-02
+  PASS  eta(pi/2) below bare core and baseline: eta(pi/2) = 0.7429233193, margin = 2.570767e-01
+
+[L2] medium_n28_wideangle_k18: ALL RULES PASS
+  PASS  shape: (28, 2), expected (28, 2), all finite
+  PASS  inner radius: min |x| = 1.363664594155379, R_in = 1.35, min |x| - R_in = 1.366e-02
+  PASS  outer radius: max |x| = 1.367784529734468, R_out = 2.85, R_out - max |x| = 1.482e+00
+  PASS  pair distance: min pair = 0.300000000399999, d_min = 0.3, min pair - d_min = 4.000e-10
+  PASS  D4 symmetry: largest mirror error = 0.000e+00 (limit 1e-09)
+  info  eta(M=11) = 0.664540017139, eta(M+2) = 0.664539591242, eta(M+4) = 0.664539612963
+  info  relative change M+2 to M+4 = 3.269e-08
+  PASS  multipole convergence: |eta(M+2) - eta(M)| / eta(M+2) = 6.409e-07 (limit 1e-05)
+  PASS  reported eta: reported 0.6645400171, relative difference 0.000e+00 (limit 1e-06)
+  PASS  beats record: eta = 0.664540017139, record = 0.8657842509, margin = 2.012442e-01 (23.244 %)
+  PASS  eta_16 below min(1, baseline): eta_16 = 0.6645080942, baseline = 1.3255458540, margin = 3.354919e-01
+  PASS  eta(pi/2) below bare core and baseline: eta(pi/2) = 0.7112704565, margin = 2.887295e-01
+
+[L3] hard_n36_broadband_k18_22: ALL RULES PASS
+  PASS  shape: (36, 2), expected (36, 2), all finite
+  PASS  inner radius: min |x| = 1.350000000484798, R_in = 1.35, min |x| - R_in = 4.848e-10
+  PASS  outer radius: max |x| = 3.099999999600000, R_out = 3.1, R_out - max |x| = 4.000e-10
+  PASS  pair distance: min pair = 0.280000000578571, d_min = 0.28, min pair - d_min = 5.786e-10
+  PASS  D4 symmetry: largest mirror error = 0.000e+00 (limit 1e-09)
+  info  eta(M=13) = 0.841082466502, eta(M+2) = 0.841086620847, eta(M+4) = 0.841084351186
+  info  relative change M+2 to M+4 = 2.698e-06
+  PASS  multipole convergence: |eta(M+2) - eta(M)| / eta(M+2) = 4.939e-06 (limit 1e-05)
+  PASS  reported eta: reported 0.8410824665, relative difference 0.000e+00 (limit 1e-06)
+  PASS  beats record: eta = 0.841082466502, record = 0.8551956069, margin = 1.411314e-02 (1.650 %)
+  PASS  eta_16 below min(1, baseline): eta_16 = 0.8411287659, baseline = 1.2830018145, margin = 1.588712e-01
+  PASS  eta(pi/2) below bare core and baseline: eta(pi/2) = 0.7691802041, margin = 2.308198e-01
+
+OVERALL: PASS
+```
+
+## Same checker rerun on the screening machine (Python 3.12.9, numpy 2.3.4, scipy 1.16.3)
+
+The only differences are the reported-eta relative differences (0 there, 5.0e-16 and 1.3e-16 here).
+
+```
+benchmark_id: acoustic-bandgap-cloak-v1 (PASS)
+
+[L1] easy_n16_mono_k16: ALL RULES PASS
+  PASS  shape: (16, 2), expected (16, 2), all finite
+  PASS  inner radius: min |x| = 1.466911334062505, R_in = 1.35, min |x| - R_in = 1.169e-01
+  PASS  outer radius: max |x| = 1.721470265604413, R_out = 2.6, R_out - max |x| = 8.785e-01
+  PASS  pair distance: min pair = 0.320000000142914, d_min = 0.32, min pair - d_min = 1.429e-10
+  PASS  D4 symmetry: largest mirror error = 0.000e+00 (limit 1e-09)
+  info  eta(M=11) = 0.742923319338, eta(M+2) = 0.742925129248, eta(M+4) = 0.742925149026
+  info  relative change M+2 to M+4 = 2.662e-08
+  PASS  multipole convergence: |eta(M+2) - eta(M)| / eta(M+2) = 2.436e-06 (limit 1e-05)
+  PASS  reported eta: reported 0.7429233193, relative difference 0.000e+00 (limit 1e-06)
+  PASS  beats record: eta = 0.742923319338, record = 0.7430240928, margin = 1.007735e-04 (0.014 %)
+  PASS  eta_16 below min(1, baseline): eta_16 = 0.9892681289, baseline = 1.1039541039, margin = 1.073187e-02
+  PASS  eta(pi/2) below bare core and baseline: eta(pi/2) = 0.7429233193, margin = 2.570767e-01
+
+[L2] medium_n28_wideangle_k18: ALL RULES PASS
+  PASS  shape: (28, 2), expected (28, 2), all finite
+  PASS  inner radius: min |x| = 1.363664594155379, R_in = 1.35, min |x| - R_in = 1.366e-02
+  PASS  outer radius: max |x| = 1.367784529734468, R_out = 2.85, R_out - max |x| = 1.482e+00
+  PASS  pair distance: min pair = 0.300000000399999, d_min = 0.3, min pair - d_min = 4.000e-10
+  PASS  D4 symmetry: largest mirror error = 0.000e+00 (limit 1e-09)
+  info  eta(M=11) = 0.664540017139, eta(M+2) = 0.664539591242, eta(M+4) = 0.664539612963
+  info  relative change M+2 to M+4 = 3.269e-08
+  PASS  multipole convergence: |eta(M+2) - eta(M)| / eta(M+2) = 6.409e-07 (limit 1e-05)
+  PASS  reported eta: reported 0.6645400171, relative difference 5.012e-16 (limit 1e-06)
+  PASS  beats record: eta = 0.664540017139, record = 0.8657842509, margin = 2.012442e-01 (23.244 %)
+  PASS  eta_16 below min(1, baseline): eta_16 = 0.6645080942, baseline = 1.3255458540, margin = 3.354919e-01
+  PASS  eta(pi/2) below bare core and baseline: eta(pi/2) = 0.7112704565, margin = 2.887295e-01
+
+[L3] hard_n36_broadband_k18_22: ALL RULES PASS
+  PASS  shape: (36, 2), expected (36, 2), all finite
+  PASS  inner radius: min |x| = 1.350000000484798, R_in = 1.35, min |x| - R_in = 4.848e-10
+  PASS  outer radius: max |x| = 3.099999999600000, R_out = 3.1, R_out - max |x| = 4.000e-10
+  PASS  pair distance: min pair = 0.280000000578571, d_min = 0.28, min pair - d_min = 5.786e-10
+  PASS  D4 symmetry: largest mirror error = 0.000e+00 (limit 1e-09)
+  info  eta(M=13) = 0.841082466502, eta(M+2) = 0.841086620847, eta(M+4) = 0.841084351186
+  info  relative change M+2 to M+4 = 2.698e-06
+  PASS  multipole convergence: |eta(M+2) - eta(M)| / eta(M+2) = 4.939e-06 (limit 1e-05)
+  PASS  reported eta: reported 0.8410824665, relative difference 1.320e-16 (limit 1e-06)
+  PASS  beats record: eta = 0.841082466502, record = 0.8551956069, margin = 1.411314e-02 (1.650 %)
+  PASS  eta_16 below min(1, baseline): eta_16 = 0.8411287659, baseline = 1.2830018145, margin = 1.588712e-01
+  PASS  eta(pi/2) below bare core and baseline: eta(pi/2) = 0.7691802041, margin = 2.308198e-01
+
+OVERALL: PASS
+```
+
+## Independent recheck with src/recheck.py (screening-stage eta.py, all 8 D4 group elements)
+
+```
+benchmark_id True | tolerances {'tol_geom': 1e-12, 'tol_d4_symmetry': 1e-09, 'multipole_convergence_rel_tol': 1e-05, 'reported_eta_rel_tol': 1e-06}
+
+easy_n16_mono_k16: N (16, 2) (need 16)
+  eta 0.742923319338  M+2 0.742925129248  rel 2.436e-06 (<= 1e-05)
+  Mac verify_output: eta 0.742923319338 M+2 0.742925129248  rel diff 4.1e-13, 2.6e-13
+  reported 0.7429233193383046 rel 0.0e+00 (<= 1e-06)
+  record 0.7430240928  beats True  margin 1.007735e-04
+  eta16 0.9892681289  eta(pi/2) 0.7429233193  baseline 1.103954  both < min(1,base): True
+  r-Rin 1.169e-01  Rout-r 8.785e-01  pair-dmin 1.429e-10  d4 err 0.00e+00
+
+medium_n28_wideangle_k18: N (28, 2) (need 28)
+  eta 0.664540017139  M+2 0.664539591242  rel 6.409e-07 (<= 1e-05)
+  Mac verify_output: eta 0.664540017139 M+2 0.664539591242  rel diff 1.7e-13, 6.5e-13
+  reported 0.6645400171388877 rel 5.0e-16 (<= 1e-06)
+  record 0.8657842509  beats True  margin 2.012442e-01
+  eta16 0.6645080942  eta(pi/2) 0.7112704565  baseline 1.325546  both < min(1,base): True
+  r-Rin 1.366e-02  Rout-r 1.482e+00  pair-dmin 4.000e-10  d4 err 0.00e+00
+
+hard_n36_broadband_k18_22: N (36, 2) (need 36)
+  eta 0.841082466502  M+2 0.841086620847  rel 4.939e-06 (<= 1e-05)
+  Mac verify_output: eta 0.841082466502 M+2 0.841086620847  rel diff 7.1e-14, 1.6e-15
+  reported 0.8410824665020599 rel 1.3e-16 (<= 1e-06)
+  record 0.8551956069  beats True  margin 1.411314e-02
+  eta16 0.8411287659  eta(pi/2) 0.7691802041  baseline 1.283002  both < min(1,base): True
+  r-Rin 4.848e-10  Rout-r 4.000e-10  pair-dmin 5.786e-10  d4 err 0.00e+00
+
+missing tiers: []
+```
